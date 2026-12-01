@@ -10,10 +10,9 @@ license = { file = "LICENSE.txt" }
 authors = [
   { name = "Callum Rollo", email = "c.rollo@outlook.com" },
 ]
-requires-python = ">=3.7"
+requires-python = ">=3.8"
 classifiers = [
   "Programming Language :: Python :: 3 :: Only",
-  "Programming Language :: Python :: 3.7",
   "Programming Language :: Python :: 3.8",
   "Programming Language :: Python :: 3.9",
   "Programming Language :: Python :: 3.10",
@@ -44,7 +43,7 @@ write_to = "cmcrameri/_version.py"
 write_to_template = "__version__ = '{version}'"
 
 [tool.ruff]
-target-version = "py37"
+target-version = "py314"
 line-length = 120
 per-file-ignores."docs/conf.py" = [ "E402" ]
 select = [
