@@ -56,4 +56,4 @@ select = [
 [tool.pyproject-fmt]
 column_width = 120
 indent = 2
-max_supported_python = "3.14"
+max_supported_python = "3.15"
