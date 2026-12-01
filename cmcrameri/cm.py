@@ -46,6 +46,8 @@ _cmap_names_diverging = (
     "bam",
     "vanimo",
     "managua",
+    "delphi",
+    "ston",
 )
 
 _cmap_names_multi_sequential = (
@@ -63,6 +65,7 @@ _cmap_base_names_cyclic = (
     "broc",
     "cork",
     "vik",
+    "batlow",
 )
 _cmap_names_cyclic = tuple(f"{name}O" for name in _cmap_base_names_cyclic)
 
