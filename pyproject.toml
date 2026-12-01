@@ -10,10 +10,9 @@ license = { file = "LICENSE.txt" }
 authors = [
   { name = "Callum Rollo", email = "c.rollo@outlook.com" },
 ]
-requires-python = ">=3.7"
+requires-python = ">=3.8"
 classifiers = [
   "Programming Language :: Python :: 3 :: Only",
-  "Programming Language :: Python :: 3.7",
   "Programming Language :: Python :: 3.8",
   "Programming Language :: Python :: 3.9",
   "Programming Language :: Python :: 3.10",
