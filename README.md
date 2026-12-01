@@ -17,7 +17,7 @@ This is a Python wrapper around Fabio Crameri's perceptually uniform colormaps.
 All credit for creating the colormaps to Fabio.
 Any errors in the Python implementation of colormaps are my own.
 
-This version is based on _Scientific colour maps_ [version 8.0](https://doi.org/10.5281/zenodo.8035877) (2023-06-14).
+This version is based on _Scientific colour maps_ [version 9.0](https://doi.org/10.5281/zenodo.1243862) (2026-11-18).
 
 ## Install
 
@@ -89,6 +89,11 @@ from cmcrameri.cm import paths
 
 paths
 ```
+
+
+## Previous releases
+
+Versions 1.x of this package were based on _Scientific colour maps_ [version 8.0](https://doi.org/10.5281/zenodo.8035877) (2023-06-14).
 
 ## License
 
