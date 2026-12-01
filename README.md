@@ -99,7 +99,4 @@ Versions 1.x of this package were based on _Scientific colour maps_ [version 8.0
 
 This work is licensed under an [MIT license](https://mit-license.org/).
 
-## Usage
 
-
-[![Stargazers over time](https://starchart.cc/callumrollo/cmcrameri.svg?variant=adaptive)](https://starchart.cc/callumrollo/cmcrameri)
