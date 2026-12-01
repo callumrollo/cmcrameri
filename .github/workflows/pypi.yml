@@ -1,17 +1,17 @@
 name: Publish to PyPI
 
 on:
-  pull_request:
-  push:
-    branches:
-      - main
   release:
     types:
       - published
 
+
 jobs:
   packages:
     runs-on: ubuntu-latest
+    environment: release
+    permissions:
+      id-token: write
     steps:
     - uses: actions/checkout@v7.0.1
 
